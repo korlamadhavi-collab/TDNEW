@@ -1,0 +1,502 @@
+[
+  {
+    "record_id": "REC_00001",
+    "defect_category": "schema_date_format",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00002",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00003",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00004",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00005",
+    "defect_category": "dq_null_ssn",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00006",
+    "defect_category": "dq_null_mandatory",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00007",
+    "defect_category": "bus_recovery_exceeds_charged_off",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00008",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00009",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00010",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00011",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00012",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00013",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00014",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00015",
+    "defect_category": "schema_date_format",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00016",
+    "defect_category": "schema_missing_field",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00017",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00018",
+    "defect_category": "schema_missing_field",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00019",
+    "defect_category": "dq_invalid_state",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00020",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00021",
+    "defect_category": "dq_duplicate_account",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00022",
+    "defect_category": "dq_null_mandatory",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00023",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00024",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00025",
+    "defect_category": "bus_invalid_agency",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00026",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00027",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00028",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00029",
+    "defect_category": "dq_invalid_zip",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00030",
+    "defect_category": "schema_type_mismatch",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00031",
+    "defect_category": "dq_invalid_state",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00032",
+    "defect_category": "dq_null_ssn",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00033",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00034",
+    "defect_category": "bus_settled_amount_mismatch",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00035",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00036",
+    "defect_category": "schema_missing_field",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00037",
+    "defect_category": "dq_invalid_state",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00038",
+    "defect_category": "schema_type_mismatch",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00039",
+    "defect_category": "dq_future_date",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00040",
+    "defect_category": "schema_missing_field",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00041",
+    "defect_category": "dq_null_mandatory",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00042",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00043",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00044",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00045",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00046",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00047",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00048",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00049",
+    "defect_category": "schema_date_format",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00050",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00051",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00052",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00053",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00054",
+    "defect_category": "bus_missing_charge_off_date",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00055",
+    "defect_category": "schema_date_format",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00056",
+    "defect_category": "schema_type_mismatch",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00057",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00058",
+    "defect_category": "dq_null_ssn",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00059",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00060",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00061",
+    "defect_category": "state_no_rule",
+    "expected_outcome": "REVIEW_REQUIRED"
+  },
+  {
+    "record_id": "REC_00062",
+    "defect_category": "schema_date_format",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00063",
+    "defect_category": "schema_missing_field",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00064",
+    "defect_category": "dq_null_mandatory",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00065",
+    "defect_category": "dq_invalid_zip",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00066",
+    "defect_category": "dq_duplicate_account",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00067",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00068",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00069",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00070",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00071",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00072",
+    "defect_category": "bus_invalid_agency",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00073",
+    "defect_category": "dq_future_date",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00074",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00075",
+    "defect_category": "schema_invalid_enum",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00076",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00077",
+    "defect_category": "bus_missing_charge_off_date",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00078",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00079",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00080",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00081",
+    "defect_category": "schema_missing_field",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00082",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00083",
+    "defect_category": "schema_missing_field",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00084",
+    "defect_category": "bus_recovery_exceeds_charged_off",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00085",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00086",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00087",
+    "defect_category": "state_no_rule",
+    "expected_outcome": "REVIEW_REQUIRED"
+  },
+  {
+    "record_id": "REC_00088",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00089",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00090",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00091",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00092",
+    "defect_category": "schema_date_format",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00093",
+    "defect_category": "dq_duplicate_account",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00094",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00095",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00096",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00097",
+    "defect_category": "state_no_rule",
+    "expected_outcome": "REVIEW_REQUIRED"
+  },
+  {
+    "record_id": "REC_00098",
+    "defect_category": "clean",
+    "expected_outcome": "PASS"
+  },
+  {
+    "record_id": "REC_00099",
+    "defect_category": "bus_settled_amount_mismatch",
+    "expected_outcome": "FAIL"
+  },
+  {
+    "record_id": "REC_00100",
+    "defect_category": "dq_future_date",
+    "expected_outcome": "FAIL"
+  }
+]

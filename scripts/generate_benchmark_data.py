@@ -12,8 +12,15 @@ import random
 import uuid
 from datetime import date, timedelta
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).parent))
+from user_pool import build_user_pool, users_for_dataset
 
 random.seed(42)
+
+# Build shared user pool once — SSN is unique per user across all datasets
+_ALL_USERS = build_user_pool(seed=42)
+_TD_USERS  = users_for_dataset(_ALL_USERS, "td")
 
 VALID_STATES = [
     "AL","AK","AZ","AR","CA","CO","CT","DE","FL","GA","HI","ID","IL","IN","IA",
@@ -60,7 +67,7 @@ DEFECT_CATEGORIES = [
 DEFECT_WEIGHTS = [60, 5, 3, 3, 2, 5, 3, 3, 2, 2, 3, 3, 2, 2, 2]
 
 
-def _clean_record(record_id: str, account_id: str, tradeline_id: str, state_code: str) -> dict:
+def _clean_record(record_id: str, account_id: str, tradeline_id: str, state_code: str, ssn: str) -> dict:
     credit_limit = round(random.uniform(500, 20000), 2)
     current_balance = round(random.uniform(0, credit_limit), 2)
     available_credit = round(credit_limit - current_balance, 2)
@@ -75,6 +82,7 @@ def _clean_record(record_id: str, account_id: str, tradeline_id: str, state_code
         "record_id": record_id,
         "account_id": account_id,
         "tradeline_id": tradeline_id,
+        "ssn": ssn,
         "product_type": "CREDIT_CARD",
         "state_code": state_code,
         "zip_code": zip_code,
@@ -180,6 +188,7 @@ def generate_dataset(size: int, name: str) -> tuple[list[dict], list[dict]]:
     for i, defect in enumerate(defect_assignments):
         record_id = f"{name.upper()}_{i+1:05d}"
         tradeline_id = str(uuid.uuid4())
+        user = random.choice(_TD_USERS)
         state_code = random.choice(KNOWN_STATES)
 
         if defect == "dq_duplicate_account" and duplicate_pool:
@@ -190,7 +199,7 @@ def generate_dataset(size: int, name: str) -> tuple[list[dict], list[dict]]:
                 duplicate_pool.append(account_id)
 
         seen_accounts.add(account_id)
-        base = _clean_record(record_id, account_id, tradeline_id, state_code)
+        base = _clean_record(record_id, account_id, tradeline_id, state_code, user["ssn"])
 
         if defect == "clean":
             records.append(base)

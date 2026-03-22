@@ -13,13 +13,15 @@
     "credit_limit",
     "available_credit",
     "past_due_amount",
-    "delinquency_bucket"
+    "delinquency_bucket",
+    "ssn"
   ],
   "uniqueness_keys": [
     "account_id",
     "tradeline_id"
   ],
   "zip_pattern": "^\\d{5}(-\\d{4})?$",
+  "ssn_pattern": "^\\d{3}-\\d{2}-\\d{4}$",
   "state_code_list": [
     "AL","AK","AZ","AR","CA","CO","CT","DE","FL","GA","HI","ID","IL","IN","IA",
     "KS","KY","LA","ME","MD","MA","MI","MN","MS","MO","MT","NE","NV","NH","NJ",

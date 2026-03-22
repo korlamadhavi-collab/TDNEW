@@ -10,6 +10,7 @@ import boto3
 from src.utils.rule_loader import load_rule_pack
 
 _ZIP_RE = re.compile(r"^\d{5}(-\d{4})?$")
+_SSN_RE = re.compile(r"^\d{3}-\d{2}-\d{4}$")
 _STATE_CODES = {
     "AL","AK","AZ","AR","CA","CO","CT","DE","FL","GA","HI","ID","IL","IN","IA",
     "KS","KY","LA","ME","MD","MA","MI","MN","MS","MO","MT","NE","NV","NH","NJ",
@@ -93,6 +94,13 @@ def validate_dataset(records: list[dict], dq_rules: dict, run_date: date | None 
                     reasons.append("DQ_FUTURE_REPORTING_DATE")
             except ValueError:
                 pass  # malformed date already caught by schema validator
+
+        # 3.13 / 3.14 — SSN must be present and match full format ###-##-####
+        ssn = record.get("ssn")
+        if ssn is None or str(ssn).strip() == "":
+            reasons.append("DQ_NULL_SSN")
+        elif not _SSN_RE.match(str(ssn).strip()):
+            reasons.append("DQ_INVALID_SSN_FORMAT")
 
         record["dq_status"] = "FAIL" if reasons else "PASS"
         existing = record.get("failure_reasons", [])

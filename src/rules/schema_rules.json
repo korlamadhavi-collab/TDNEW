@@ -14,7 +14,8 @@
     "available_credit",
     "past_due_amount",
     "delinquency_bucket",
-    "dispute_flag"
+    "dispute_flag",
+    "ssn"
   ],
   "field_types": {
     "current_balance": "float",
